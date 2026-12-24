@@ -2,6 +2,11 @@
 
 An n8n workflow for a service agency. A visitor can fix a mistyped phone number without re-entering their name or service. The team receives two separate queues in Google Sheets.
 
+## Workflow Overview
+
+![Nova Lead Management - n8n Workflow](./workflow.png)
+
+
 | Input | Result |
 | --- | --- |
 | Invalid phone | Ask again. No write until the phone passes. |
